@@ -1,0 +1,330 @@
+.dubai-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+
+.dubai-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://i.pinimg.com/originals/8f/e3/56/8fe3563db9bc5a65f625497af935e883.gif") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+
+.bali-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://media.istockphoto.com/id/675172642/photo/pura-ulun-danu-bratan-temple-in-bali.jpg?s=612x612&w=0&k=20&c=_MPdmDviIyhldqhf7t6s63C-bZbTGfNHMlJP9SIa8Y0=") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+
+.london-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://i.makeagif.com/media/2-29-2016/O3TEom.gif") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.hiking-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://www.buybozemanhomes.com/uploads/_YouTube%20Thumbnails.png") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.singapore-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://img.freepik.com/free-photo/merlion-statue-cityscape-singapore_335224-666.jpg") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.maldives-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fG1hbGRpdmVzfGVufDB8fDB8fHww") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.paris-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.rome-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://plus.unsplash.com/premium_photo-1661952706536-ab7f47e92c1c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cm9tZSUyMGl0YWx5fGVufDB8fDB8fHww") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.santorini-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://media.istockphoto.com/id/166471469/photo/architecture-of-oia-town-on-santorini.jpg?s=612x612&w=0&k=20&c=hcr_qpS22AkPk2Kf0ERiUKXBrxBGvtgrbK3hq-vcKCk=") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.sydney-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1528072164453-f4e8ef0d475a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3lkbmV5fGVufDB8fDB8fHww") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.tokyo-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.pexels.com/photos/2506923/pexels-photo-2506923.jpeg?cs=srgb&dl=pexels-apasaric-2506923.jpg&fm=jpg") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table th, .table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #000000;
+  color:white;
+  font-weight: bold;
+}
+
+.table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.paragliding-banner {
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1471247511763-88a722fc9919?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGFyYWdsaWRpbmd8ZW58MHx8MHx8fDA%3D") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
+  height:400px;
+  align-items: center; 
+  justify-content: center;
+
+}
+
+.dubai-page h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  color: #000000;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+.banner-title {
+  font-size: 6rem;
+  font-weight: bold;
+  top:90px
+}
+.banner-subtitle {
+    font-size: 2.5rem;
+    font-weight:normal
+  }
+
+.itinerary-section,
+.locations-section,
+.pricing-section {
+  margin-bottom: 30px;
+}
+
+.itinerary-section h2,
+.locations-section h2,
+.pricing-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.itinerary-section ol {
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+.locations-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.locations-section li {
+  margin-bottom: 10px;
+}
+
+.locations-section label {
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.locations-section input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+.pricing-section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.add-plan-btn {
+  padding: 10px 20px;
+  background: #000000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-plan-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.add-plan-btn:not(:disabled):hover {
+  background: #000203;
+}
+
+/* YouTube Video Styling */
+.video-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.video-container iframe {
+  border-radius: 8px;
+  height:600px
+}
+.bannercentred{
+  text-align: center;
+  font-size: 2.5rem;
+  color: #fff;
+  margin-top: 20px;
+  font-weight: bold;
+}

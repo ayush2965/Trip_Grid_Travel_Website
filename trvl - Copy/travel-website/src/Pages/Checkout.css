@@ -1,0 +1,307 @@
+
+.checkout-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+}
+
+
+.progress-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #b5a0a000;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 700px;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0);
+  position: relative;
+}
+
+.progress-bar::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  right: 40px;
+  height: 3px;
+  background: #ddd;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.step {
+  position: relative;
+  z-index: 2;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #777;
+  background: #fff;
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  min-width: 120px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.step.active {
+  background: #000000;
+  color: #fff;
+  border-color: #000305;
+  font-weight: 600;
+}
+
+.step.completed {
+  background: #28a745;
+  color: #fff;
+  border-color: #28a745;
+}
+
+@media (max-width: 600px) {
+  .progress-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .progress-bar::before {
+    display: none;
+  }
+  .step {
+    width: 100%;
+  }
+}
+
+
+.checkout-main-card {
+  display: flex;
+  flex-direction: row;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  width: 90%;
+  max-width: 1100px;
+  gap: 20px;
+}
+
+.checkout-form-section {
+  flex: 2;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  color: #333;
+}
+
+.checkout-title {
+  text-align: center;
+  font-size: 26px;
+  color: #000000;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+
+.selected-plan {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #f9fafc;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.selected-plan img {
+  width: 120px;
+  height: 90px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.selected-plan h3 {
+  margin: 0;
+  color: #34495e;
+  font-size: 20px;
+}
+
+.selected-plan p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.selected-plan h4 {
+  color: #27ae60;
+  margin-top: 5px;
+}
+
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+/* Checkbox */
+.form-group.checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+/* Confirm Button */
+.confirm-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.confirm-btn:hover {
+  background: #333;
+}
+
+/* Support Section */
+.support-section {
+  background: #f1f3f6;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+
+.checkout-right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Trip Summary */
+.checkout-summary {
+  background: #f9fafc;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.checkout-summary h3 {
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.checkout-summary p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #555;
+}
+
+.checkout-summary hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 12px 0;
+}
+
+.checkout-summary h4 {
+  color: #27ae60;
+}
+
+.cancellation-policy {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #666;
+  background: #f1f3f6;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+
+.selected-destinations {
+  background: #f9fafc;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.selected-destinations h3 {
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.selected-destinations ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.selected-destinations li {
+  font-size: 14px;
+  color: #555;
+  padding: 5px 0;
+  border-bottom: 1px dashed #ddd;
+}
+
+.selected-destinations li:last-child {
+  border-bottom: none;
+}
+
+/* Responsive Layout */
+@media (max-width: 900px) {
+  .checkout-main-card {
+    flex-direction: column;
+  }
+  .checkout-right-section {
+    position: relative;
+    top: unset;
+  }
+}

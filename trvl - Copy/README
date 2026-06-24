@@ -1,0 +1,27 @@
+frontend packages :- npm install react-router-dom react-icons tailwind axios
+backend packages:- npm install express mongoose cors nodemon dotenv jsonwebtoken bcryptjs
+
+Database Structure & Schema:-
+Database name- trip_grid
+Collections:-
+1. users
+   - { fullName: String, email: String, password: String}
+2. bookings
+   Sample :
+   {
+     userId: ObjectId,
+     fullName: String,
+     email: String,
+     phone: String,
+     startDate: Date,
+     endDate: Date,
+     visaDate: Date,
+     travelers: Number,
+     insurance: Boolean,
+     specialRequests: String,
+     paymentMethod: String,
+     tripTitle: String,
+     tripDescription: String,
+     totalPrice: Number,
+     bookingDate: Date
+   }

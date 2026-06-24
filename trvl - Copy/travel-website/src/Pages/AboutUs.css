@@ -1,0 +1,178 @@
+.about-container {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Banner Section */
+.about-banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://wallpapers.com/images/hd/beautiful-travel-2560-x-1703-wallpaper-gxkaxl0zmx9lpup4.jpg") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  margin-bottom: 30px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-title {
+  font-size: 6rem;
+  font-weight: bold;
+}
+
+.banner-subtitle {
+  font-size: 2.5rem;
+  font-weight: normal;
+}
+
+/* Who We Are Section */
+.who-we-are {
+  padding: 50px 10%;
+  background: #fff;
+  margin-bottom: 30px;
+}
+
+.who-content {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.who-image img {
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.who-text {
+  flex: 1;
+}
+
+.who-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.who-text p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Mission Section */
+.mission-section {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 8%;
+  background: linear-gradient(to right, #000000, #03111f);
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: -10px; 
+}
+
+.mission-card {
+  background: #fff;
+  padding: 40px 30px;
+  width: 320px;
+  min-height: 200px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+
+.mission-card i {
+  font-size: 3rem;
+  color: #15273b;
+  margin-bottom: 15px;
+}
+
+.mission-card h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.mission-card p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Team Section */
+.team-section {
+  padding: 60px 10%;
+  background: #fff;
+  text-align: center;
+}
+
+.team-members {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.team-card {
+  width: 180px;
+  text-align: center;
+}
+
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Why Choose Us */
+.why-us {
+  padding: 60px 10%;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.why-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.icon-card {
+  width: 150px;
+  text-align: center;
+}
+
+.icon-card i {
+  font-size: 2rem;
+  color: #15273b;
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .who-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .who-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+  .mission-card {
+    width: 100%;
+    max-width: 450px;
+  }
+}
